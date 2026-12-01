@@ -8,13 +8,13 @@
 # set are reused wholesale; only the source is swapped.
 orca-slicer.overrideAttrs (prev: {
   pname = "orca-slicer-nanashi";
-  version = "Nightly-Rolling-unstable-2026-11-29";
+  version = "Nightly-Rolling-unstable-2026-11-30";
 
   src = fetchFromGitHub {
     owner = "NanashiTheNameless";
     repo = "OrcaSlicer";
-    rev = "95759d75b8ded88a480401bb8a6dcbf89127142d";
-    hash = "sha256-1fAl+Cf5FsChYsVWRvekKbptETYQe/PhrMHlT2+L68w=";
+    rev = "64db790e6cbb4298b207d04da7eb77326ba9b0ab";
+    hash = "sha256-n6eGI1T38L52xWs5P2aFv6DNFKY/V3F5ucAJEEDUxjw=";
   };
 
   passthru =
