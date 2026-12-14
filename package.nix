@@ -13,8 +13,8 @@ orca-slicer.overrideAttrs (prev: {
   src = fetchFromGitHub {
     owner = "NanashiTheNameless";
     repo = "OrcaSlicer";
-    rev = "25422d7a4fb2c1547730ca7e86a80198cfb952a4";
-    hash = "sha256-XH9qASHM6XVDh4SOfkVYonYTM2WURF32gdU8MAKo/2U=";
+    rev = "72d59f6ef3a4cbe9fb77d45cfbccdff936216467";
+    hash = "sha256-fDibQQee1TSH0jwuyQeD+x/4UwPdfUzJ2nMrq0Fgya0=";
   };
 
   passthru =
